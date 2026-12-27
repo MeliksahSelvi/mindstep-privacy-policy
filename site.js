@@ -19,9 +19,3 @@ if (toc) {
 document.querySelectorAll('.lang a').forEach((a) => {
   a.addEventListener('click', () => { a.hash = location.hash; });
 });
-
-// On the start page, readers whose device is not in Turkish see English first.
-const choices = document.querySelector('.choices');
-if (choices && !navigator.language.toLowerCase().startsWith('tr')) {
-  choices.prepend(choices.querySelector('[lang="en"]'));
-}

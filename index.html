@@ -3,35 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mindstep Policies</title>
-  <meta name="theme-color" content="#7ddcc4">
+  <title>Mindstep Privacy Policy</title>
+  <!-- Opens the Turkish text on Turkish devices and the English text on all others. -->
+  <script>
+    var lang = (navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+    location.replace('privacy-policy-' + lang + '.html' + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=privacy-policy-en.html"></noscript>
   <link rel="icon" href="icon.png">
-  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="home">
-  <header class="hero">
-    <div class="intro">
-      <img src="icon.png" alt="" width="112" height="112">
-      <h1>Mindstep</h1>
-      <p class="meta"><span lang="en">Choose Your Language</span> / <span lang="tr">Dil Seçiniz</span></p>
-    </div>
-  </header>
-
+<body>
   <main class="choices">
     <section lang="tr">
-      <h2>Türkçe</h2>
       <a href="privacy-policy-tr.html">Gizlilik Politikası</a>
-      <a href="terms-tr.html">Kullanım Şartları</a>
     </section>
     <section lang="en">
-      <h2>English</h2>
       <a href="privacy-policy-en.html">Privacy Policy</a>
-      <a href="terms-en.html">Terms of Service</a>
     </section>
   </main>
-
-  <script src="site.js"></script>
 </body>
 </html>

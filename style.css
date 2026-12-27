@@ -102,9 +102,7 @@ footer p { margin: 0; }
 footer a { display: inline-block; padding: 8px 0; }
 footer p:first-child { padding: 8px 0; }
 
-/* Start page */
-.home .intro { max-width: 760px; }
-.home h1 { margin: 20px 0 6px; }
+/* Language links, seen only if a redirect does not run */
 .choices { display: flex; flex-wrap: wrap; gap: 36px 48px; max-width: 760px; margin: 0 auto; padding: 36px 20px 56px; }
 .choices section { flex: 1 1 280px; margin: 0; padding: 0; border: 0; }
 .choices a { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; border-top: 1px solid var(--line); color: var(--ink); font-size: 1.1rem; text-decoration: none; }
