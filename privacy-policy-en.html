@@ -1,4 +1,3 @@
-```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,98 +6,6 @@
   <title>Privacy Policy – Mindstep</title>
   <meta name="description" content="Privacy Policy for the Mindstep mobile application by Melikşah Selvi.">
   <meta name="author" content="Melikşah Selvi">
-  <style>
-    :root{
-      --bg:#0f172a;
-      --card:#111827;
-      --text:#e5e7eb;
-      --muted:#94a3b8;
-      --accent:#22d3ee;
-      --border:#1f2937;
-    }
-
-    *{
-      box-sizing:border-box
-    }
-
-    html,body{
-      margin:0;
-      padding:0;
-      background:var(--bg);
-      color:var(--text);
-      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,Apple Color Emoji,Segoe UI Emoji,sans-serif;
-      line-height:1.6
-    }
-
-    a{
-      color:var(--accent);
-      text-decoration:none
-    }
-
-    a:hover{
-      text-decoration:underline
-    }
-
-    .wrap{
-      max-width:900px;
-      margin:0 auto;
-      padding:48px 20px
-    }
-
-    header{
-      margin-bottom:28px
-    }
-
-    h1{
-      font-size:clamp(1.8rem,2.5vw,2.4rem);
-      line-height:1.2;
-      margin:0 0 12px
-    }
-
-    h2{
-      font-size:1.25rem;
-      margin:28px 0 10px
-    }
-
-    p,li{
-      color:var(--text)
-    }
-
-    .card{
-      background:var(--card);
-      border:1px solid var(--border);
-      border-radius:14px;
-      padding:24px
-    }
-
-    .muted{
-      color:var(--muted)
-    }
-
-    .grid{
-      display:grid;
-      gap:16px
-    }
-
-    .toc{
-      border-left:3px solid var(--accent);
-      padding-left:14px;
-      margin:18px 0
-    }
-
-    code{
-      background:#0b1220;
-      padding:2px 6px;
-      border-radius:6px
-    }
-
-    footer{
-      margin-top:36px;
-      font-size:.95rem;
-      color:var(--muted)
-    }
-  </style>
-
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -114,13 +21,24 @@
     "email":"meliksahselvi.engineer@gmail.com"
   }
   </script>
+  <meta name="theme-color" content="#7ddcc4">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <main class="wrap">
-    <header>
+  <header class="hero">
+    <div class="bar">
+      <a class="brand" href="index.html"><img src="icon.png" alt="" width="36" height="36">Mindstep</a>
+      <nav class="lang" aria-label="Language">
+        <a href="privacy-policy-tr.html" lang="tr" hreflang="tr">Türkçe</a>
+        <a href="privacy-policy-en.html" lang="en" hreflang="en" aria-current="page">English</a>
+      </nav>
+    </div>
+    <div class="intro">
       <h1>Privacy Policy</h1>
-      <p class="muted">
+      <p class="meta">
         Effective date:
         <strong>2026-08-18</strong>
         &middot;
@@ -130,9 +48,30 @@
         Publisher:
         <strong>Melikşah Selvi</strong>
       </p>
-    </header>
+    </div>
+  </header>
 
-    <section class="card">
+  <main class="page">
+    <details class="toc">
+      <summary>Contents</summary>
+      <ol>
+        <li><a href="#collection">Information Collection and Use</a></li>
+        <li><a href="#leaderboards">Leaderboards and Fitness Data</a></li>
+        <li><a href="#retention">Data Retention</a></li>
+        <li><a href="#deletion">Data Deletion</a></li>
+        <li><a href="#log-data">Log Data</a></li>
+        <li><a href="#cookies">Cookies</a></li>
+        <li><a href="#purchases">In-App Purchases</a></li>
+        <li><a href="#providers">Service Providers</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#links">Links to Other Sites</a></li>
+        <li><a href="#children">Children’s Privacy</a></li>
+        <li><a href="#changes">Changes to This Privacy Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ol>
+    </details>
+
+    <article>
       <p>
         Melikşah Selvi built <strong>Mindstep</strong> as a free-to-download
         application supported by advertising. The app offers an optional
@@ -159,24 +98,8 @@
         Terms and Conditions, unless otherwise defined in this Privacy Policy.
       </p>
 
-      <div class="toc">
-        <strong>Contents</strong>
-        <ul>
-          <li><a href="#collection">Information Collection and Use</a></li>
-          <li><a href="#retention">Data Retention</a></li>
-          <li><a href="#deletion">Data Deletion</a></li>
-          <li><a href="#log-data">Log Data</a></li>
-          <li><a href="#cookies">Cookies</a></li>
-          <li><a href="#providers">Service Providers</a></li>
-          <li><a href="#security">Security</a></li>
-          <li><a href="#links">Links to Other Sites</a></li>
-          <li><a href="#children">Children’s Privacy</a></li>
-          <li><a href="#changes">Changes to This Privacy Policy</a></li>
-          <li><a href="#contact">Contact Us</a></li>
-        </ul>
-      </div>
-
-      <h2 id="collection">Information Collection and Use</h2>
+      <section id="collection">
+        <h2>Information Collection and Use</h2>
 
       <p>
         Mindstep processes only the information necessary to provide, maintain,
@@ -190,8 +113,10 @@
         information are transmitted to and stored using Firebase services so
         that daily, weekly, and monthly rankings can be calculated and displayed.
       </p>
+      </section>
 
-      <h2 id="leaderboards">Leaderboards and Fitness Data</h2>
+      <section id="leaderboards">
+        <h2>Leaderboards and Fitness Data</h2>
 
       <p>
         Participation in Mindstep leaderboards is optional. If you provide your
@@ -234,8 +159,10 @@
         to provide their services, subject to their respective privacy
         policies.
       </p>
+      </section>
 
-      <h2 id="retention">Data Retention</h2>
+      <section id="retention">
+        <h2>Data Retention</h2>
 
       <p>
         Mindstep retains user data only for as long as necessary to provide the
@@ -254,28 +181,26 @@
         account-related data controlled by Mindstep is deleted as part of the
         account deletion process.
       </p>
+      </section>
 
-      <h2 id="deletion">Data Deletion</h2>
+      <section id="deletion">
+        <h2>Data Deletion</h2>
 
       <p>
         You can delete your Mindstep account directly from within the app by
         going to:
       </p>
 
-      <p>
-        <strong>Settings → Delete Account</strong>
-      </p>
+      <p class="path"><strong>Settings → Delete Account</strong></p>
 
       <p>When you delete your account:</p>
 
       <ul>
         <li>
-          <li>
             Account-related data controlled by Mindstep in Firebase, including
             leaderboard participation data and stored leaderboard step totals,
             is deleted or de-identified.
           </li>
-        </li>
         <li>
           Your Firebase Authentication account is deleted.
         </li>
@@ -289,12 +214,12 @@
         If you cannot access the app or need assistance with deleting your
         account or associated data, you may submit a deletion request by
         contacting
-        <a href="mailto:meliksahselvi.engineer@gmail.com">
-          meliksahselvi.engineer@gmail.com
-        </a>.
+        <a href="mailto:meliksahselvi.engineer@gmail.com">meliksahselvi.engineer@gmail.com</a>.
       </p>
+      </section>
 
-      <h2 id="log-data">Log Data</h2>
+      <section id="log-data">
+        <h2>Log Data</h2>
 
       <p>
         I want to inform you that whenever you use my Service, in a case of an
@@ -305,8 +230,10 @@
         when utilizing my Service, the time and date of your use of the
         Service, crash information, diagnostics, and other statistics.
       </p>
+      </section>
 
-      <h2 id="cookies">Cookies</h2>
+      <section id="cookies">
+        <h2>Cookies</h2>
 
       <p>
         Cookies are files with a small amount of data that are commonly used as
@@ -322,8 +249,10 @@
         may have options to manage these technologies depending on your device
         and the applicable third-party service.
       </p>
+      </section>
 
-      <h2 id="purchases">In-App Purchases</h2>
+      <section id="purchases">
+        <h2>In-App Purchases</h2>
 
       <p>
         Mindstep offers an optional non-consumable in-app purchase that
@@ -346,8 +275,10 @@
         Deleting your Mindstep account does not delete transaction records that
         Apple or Google is legally required to retain.
       </p>
+      </section>
 
-      <h2 id="providers">Service Providers</h2>
+      <section id="providers">
+        <h2>Service Providers</h2>
 
       <p>
         I may employ third-party companies and services due to the following
@@ -373,8 +304,10 @@
         processing, retention, and use of information are also subject to their
         own privacy policies and applicable legal obligations.
       </p>
+      </section>
 
-      <h2 id="security">Security</h2>
+      <section id="security">
+        <h2>Security</h2>
 
       <p>
         I value your trust in providing us your Personal Information, thus we
@@ -383,8 +316,10 @@
         electronic storage is 100% secure and reliable, and I cannot guarantee
         its absolute security.
       </p>
+      </section>
 
-      <h2 id="links">Links to Other Sites</h2>
+      <section id="links">
+        <h2>Links to Other Sites</h2>
 
       <p>
         This Service may contain links to other sites. If you click on a
@@ -394,8 +329,10 @@
         and assume no responsibility for the content, privacy policies, or
         practices of any third-party sites or services.
       </p>
+      </section>
 
-      <h2 id="children">Children’s Privacy</h2>
+      <section id="children">
+        <h2>Children’s Privacy</h2>
 
       <p>
         I do not knowingly collect personally identifiable information from
@@ -411,8 +348,10 @@
         identifiable information to us through the Application and/or
         Services, please contact us so appropriate action can be taken.
       </p>
+      </section>
 
-      <h2 id="changes">Changes to This Privacy Policy</h2>
+      <section id="changes">
+        <h2>Changes to This Privacy Policy</h2>
 
       <p>
         I may update this Privacy Policy from time to time. You are advised to
@@ -420,32 +359,31 @@
         available by posting the updated Privacy Policy on this page.
       </p>
 
-      <p class="muted">
+      <p>
         This policy is effective as of <strong>2026-09-08</strong>.
       </p>
+      </section>
 
-      <h2 id="contact">Contact Us</h2>
+      <section id="contact">
+        <h2>Contact Us</h2>
 
       <p>
         If you have any questions, suggestions, or requests regarding this
         Privacy Policy or deletion of your account and associated data, contact
         me at
-        <a href="mailto:meliksahselvi.engineer@gmail.com">
-          meliksahselvi.engineer@gmail.com
-        </a>.
+        <a href="mailto:meliksahselvi.engineer@gmail.com">meliksahselvi.engineer@gmail.com</a>.
       </p>
-    </section>
-
-    <footer>
-      <p>
-        &copy; <span id="year"></span> Melikşah Selvi. All rights reserved.
-      </p>
-    </footer>
+      </section>
+    </article>
   </main>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <footer>
+    <p>
+      &copy; <span id="year"></span> Melikşah Selvi. All rights reserved.
+    </p>
+    <p><a href="terms-en.html">Terms of Service</a></p>
+  </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>
-```
