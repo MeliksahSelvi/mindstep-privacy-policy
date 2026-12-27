@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mindstep Privacy Policy</title>
+  <!-- Opens the Turkish text on Turkish devices and the English text on all others. -->
+  <script>
+    var lang = (navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+    location.replace('../privacy-policy-' + lang + '.html' + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=../privacy-policy-en.html"></noscript>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <main class="choices">
+    <section lang="tr">
+      <a href="../privacy-policy-tr.html">Gizlilik Politikası</a>
+    </section>
+    <section lang="en">
+      <a href="../privacy-policy-en.html">Privacy Policy</a>
+    </section>
+  </main>
+</body>
+</html>

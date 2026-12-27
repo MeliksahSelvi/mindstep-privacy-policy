@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mindstep Terms of Service</title>
+  <!-- Opens the Turkish text on Turkish devices and the English text on all others. -->
+  <script>
+    var lang = (navigator.language || '').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+    location.replace('../terms-' + lang + '.html' + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=../terms-en.html"></noscript>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+  <main class="choices">
+    <section lang="tr">
+      <a href="../terms-tr.html">Kullanım Şartları</a>
+    </section>
+    <section lang="en">
+      <a href="../terms-en.html">Terms of Service</a>
+    </section>
+  </main>
+</body>
+</html>
